@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#09090b">
 <title>VAN CRACKER</title>
 <script src="https://cdn.tailwindcss.com"></script>
@@ -10,13 +10,12 @@
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Inter:wght@400;600;800&display=swap');
 body{font-family:'Inter',sans-serif;background:#030712;color:#fff;overflow:hidden;user-select:none;-webkit-tap-highlight-color:transparent;background-image:radial-gradient(circle at 50% -20%,#1e1b4b 0%,#030712 70%);background-attachment:fixed}
-.font-tech-3d{font-family:'Orbitron',sans-serif;text-shadow:0 1px 0 #94a3b8,0 2px 0 #64748b,0 3px 0 #475569,0 4px 0 #334155,0 5px 0 #1e293b,0 6px 1px rgba(0,0,0,.1),0 1px 3px rgba(0,0,0,.3),0 3px 5px rgba(0,0,0,.2),0 5px 10px rgba(0,0,0,.25),0 10px 10px rgba(0,0,0,.2),0 20px 20px rgba(0,0,0,.15),0 0 15px rgba(56,189,248,.6);letter-spacing:2px;transform:perspective(500px) rotateX(10deg)}
+.ft{font-family:'Orbitron',sans-serif;text-shadow:0 1px 0 #94a3b8,0 2px 0 #64748b,0 3px 0 #475569,0 4px 0 #334155,0 5px 0 #1e293b,0 6px 1px rgba(0,0,0,.1),0 1px 3px rgba(0,0,0,.3),0 3px 5px rgba(0,0,0,.2),0 5px 10px rgba(0,0,0,.25),0 10px 10px rgba(0,0,0,.2),0 20px 20px rgba(0,0,0,.15),0 0 15px rgba(56,189,248,.6);letter-spacing:2px;transform:perspective(500px) rotateX(10deg)}
 ::-webkit-scrollbar{display:none}*{scrollbar-width:none;-ms-overflow-style:none}
-.bubble-enter{animation:bubbleEnter .8s cubic-bezier(.34,1.8,.64,1) forwards}.bubble-exit{animation:bubbleExit .5s cubic-bezier(.34,1.8,.64,1) forwards}
+.bubble-enter{animation:bubbleEnter .8s cubic-bezier(.34,1.8,.64,1) forwards}
 @keyframes bubbleEnter{0%{opacity:0;transform:scale(.5) translateY(40px) rotate(-5deg)}70%{transform:scale(1.05) translateY(-5px) rotate(2deg)}100%{opacity:1;transform:scale(1) translateY(0) rotate(0)}}
-@keyframes bubbleExit{0%{opacity:1;transform:scale(1) translateY(0)}100%{opacity:0;transform:scale(.6) translateY(-30px)}}
 .glass-panel{background:linear-gradient(135deg,rgba(255,255,255,.1),rgba(255,255,255,.02));backdrop-filter:blur(25px) saturate(250%);-webkit-backdrop-filter:blur(25px) saturate(250%);border:1.5px solid rgba(255,255,255,.2);border-top:2px solid rgba(255,255,255,.4);border-left:2px solid rgba(255,255,255,.3);box-shadow:0 15px 35px -5px rgba(0,0,0,.9),inset 0 2px 5px rgba(255,255,255,.3);transform-style:preserve-3d;border-radius:1.5rem}
-.glass-input{background:rgba(0,0,0,.6);border:1.5px solid rgba(255,255,255,.15);transition:all .3s;box-shadow:inset 0 4px 8px rgba(0,0,0,.6)}
+.glass-input{background:rgba(0,0,0,.6);border:1.5px solid rgba(255,255,255,.15);transition:all .3s;box-shadow:inset 0 4px 8px rgba(0,0,0,.6);color:#fff}
 .glass-input:focus{border-color:#38bdf8;background:rgba(0,0,0,.8);box-shadow:0 0 0 4px rgba(56,189,248,.3),inset 0 4px 8px rgba(0,0,0,.6);outline:none}
 .btn-3d{background:linear-gradient(135deg,#0ea5e9,#3b82f6);transition:all .2s cubic-bezier(.34,1.56,.64,1);box-shadow:0 6px 0 #1e3a8a,0 10px 20px rgba(14,165,233,.5),inset 0 2px 2px rgba(255,255,255,.4);border-bottom:2px solid #60a5fa}
 .btn-3d:active{transform:translateY(6px);box-shadow:0 0 0 #1e3a8a,0 2px 5px rgba(14,165,233,.5)}
@@ -32,20 +31,10 @@ body{font-family:'Inter',sans-serif;background:#030712;color:#fff;overflow:hidde
 @keyframes spin{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
 @keyframes pulse{0%{transform:scale(.8)}50%{transform:scale(1.2)}100%{transform:scale(.8)}}
 @keyframes fpFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-7px) scale(1.035)}}
-@keyframes fpScanPulse{from{transform:scale(.94);filter:drop-shadow(0 0 10px #22d3ee)}to{transform:scale(1.08);filter:drop-shadow(0 0 30px #67e8f9)}}
-@keyframes fpScanRing{0%{transform:scale(.82);opacity:.9}100%{transform:scale(1.18);opacity:0}}
-.fp-container.active .fp-icon{animation:fpScanPulse .85s ease-in-out infinite alternate;color:#ecfeff}
-.fp-container.active::before{animation:fpScanRing 1.4s ease-out infinite}
 .fp-container::before{content:"";position:absolute;inset:8%;border-radius:50%;pointer-events:none;border:1px solid rgba(125,211,252,.45);box-shadow:inset 0 0 30px rgba(34,211,238,.12),0 0 34px rgba(34,211,238,.16);animation:fpHalo 3.8s ease-in-out infinite}
 .fp-container::after{content:"";position:absolute;inset:19%;border-radius:50%;pointer-events:none;border:1px solid rgba(255,255,255,.18);background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.16),transparent 42%),linear-gradient(145deg,rgba(255,255,255,.10),rgba(56,189,248,.035));backdrop-filter:blur(8px);box-shadow:inset 0 2px 10px rgba(255,255,255,.18),0 18px 45px rgba(0,0,0,.45)}
 @keyframes fpHalo{0%,100%{transform:scale(.96);opacity:.55}50%{transform:scale(1.04);opacity:1}}
-.fp-bubble{position:absolute;z-index:3;width:13px;height:13px;border-radius:50%;border:1px solid rgba(255,255,255,.65);background:radial-gradient(circle at 30% 25%,#fff,rgba(125,211,252,.55) 28%,rgba(14,165,233,.08) 72%);box-shadow:inset -2px -3px 6px rgba(14,165,233,.24),0 0 14px rgba(125,211,252,.35);animation:fpBubble 4.8s ease-in-out infinite;pointer-events:none}
-.fp-bubble.b1{left:5%;top:28%;width:17px;height:17px;animation-delay:-1s}.fp-bubble.b2{right:4%;top:23%;width:10px;height:10px;animation-delay:-2.2s}.fp-bubble.b3{left:16%;bottom:12%;width:11px;height:11px;animation-delay:-3s}.fp-bubble.b4{right:14%;bottom:9%;width:19px;height:19px;animation-delay:-.5s}
-@keyframes fpBubble{0%,100%{transform:translate3d(0,0,0) scale(.85);opacity:.55}50%{transform:translate3d(5px,-15px,0) scale(1.15);opacity:1}}
-.log-container{position:fixed;inset:0;background:rgba(3,4,8,.97);backdrop-filter:blur(30px);z-index:9999;display:none;flex-direction:column;padding:20px;font-family:'Courier New',monospace;color:#4ade80;font-size:14px}
-.hidden{display:none!important}.page-content{width:100%;min-height:100%}
-.nav-item{transition:all .4s cubic-bezier(.34,1.56,.64,1)}.nav-item.active{color:#38bdf8;transform:none!important}.nav-item.active .nav-icon{filter:drop-shadow(0 0 15px rgba(56,189,248,1))}
-.van-bottom-nav{flex:0 0 auto;flex-shrink:0;transform:none!important;margin-bottom:0!important}
+.hidden{display:none!important}
 .login-screen{isolation:isolate;overflow-y:auto;background:radial-gradient(ellipse at 50% 0%,#142c58 0%,#080f25 42%,#030712 100%)}
 .login-grid{position:absolute;inset:0;opacity:.12;pointer-events:none;background-image:linear-gradient(rgba(125,211,252,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(125,211,252,.22) 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
 .login-orb{position:absolute;width:min(68vw,390px);aspect-ratio:1;border-radius:50%;pointer-events:none}
@@ -56,14 +45,230 @@ body{font-family:'Inter',sans-serif;background:#030712;color:#fff;overflow:hidde
 .login-topline span{height:1px;width:34px;background:linear-gradient(90deg,transparent,#38bdf8)}.login-topline span:last-child{transform:rotate(180deg)}
 .remember-login{display:flex;align-items:center;gap:11px;padding:12px 13px;margin-top:3px;border:1px solid rgba(148,163,184,.2);border-radius:15px;background:rgba(2,6,23,.42);cursor:pointer}
 .remember-check{position:absolute;opacity:0;width:1px;height:1px}
-.remember-box{width:21px;height:21px;flex:none;display:grid;place-items:center;border:1.5px solid #64748b;border-radius:6px;color:transparent;font-size:11px;transition:background .18s,border-color .18s}
+.remember-box{width:21px;height:21px;flex:none;display:grid;place-items:center;border:1.5px solid #64748b;border-radius:6px;color:transparent;font-size:11px}
 .remember-check:checked+.remember-box{background:#0284c7;border-color:#38bdf8;color:white}
 .remember-login strong{display:block;color:#e2e8f0;font-size:12px}.remember-login small{display:block;color:#94a3b8;font-size:10px;margin-top:2px}
 .login-submit{box-shadow:0 7px 0 #1e3a8a,0 14px 24px rgba(14,165,233,.28),inset 0 2px 2px rgba(255,255,255,.4);letter-spacing:.12em}
-.login-device-note{margin-top:17px;text-align:center;color:#64748b;font-size:9px}.login-device-note i{color:#38bdf8;margin-right:4px}
-.liquid-glass{background:linear-gradient(135deg,rgba(255,255,255,.17),rgba(255,255,255,.035) 48%,rgba(56,189,248,.08));border:1px solid rgba(255,255,255,.28);border-top-color:rgba(255,255,255,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.32),inset 0 -12px 28px rgba(56,189,248,.035),0 18px 42px rgba(0,0,0,.42);backdrop-filter:blur(22px) saturate(190%)}
-.screen-video{background:#000}.screen-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.video-skip-text{background:transparent;border:0;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.95),0 0 18px rgba(34,211,238,.8);animation:skipPulse 2s ease-in-out infinite}
+.login-device-note{margin-top:17px;text-align:center;color:#64748b;font-size:9px}
+.screen-video{background:#000}
+.screen-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.video-skip-text{background:transparent;border:0;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.95),0 0 18px rgba(34,211,238,.8);z-index:50}
+.spin{animation:spin 1s linear infinite}
+#err-overlay{position:fixed;inset:0;z-index:99999;display:none;flex-direction:column;align-items:center;justify-content:center;background:rgba(3,4,8,.98);backdrop-filter:blur(20px);font-family:'Courier New',monospace;padding:24px;text-align:center}
+#err-overlay.show{display:flex}
+.err-code{font-size:64px;font-weight:900;color:#ef4444;letter-spacing:6px;margin-bottom:8px;text-shadow:0 0 30px rgba(239,68,68,.6)}
+.err-title{font-size:13px;font-weight:800;color:#fff;letter-spacing:.32em;text-transform:uppercase;margin-bottom:6px}
+.err-sub{font-size:11px;color:#94a3b8;margin-bottom:24px;max-width:300px;line-height:1.6}
+.err-log{width:min(100%,340px);background:rgba(0,0,0,.7);border:1px solid rgba(239,68,68,.3);border-radius:14px;padding:14px;text-align:left;font-size:10px;color:#f87171;line-height:1.8;margin-bottom:24px}
+.err-log div{opacity:0;animation:logFade .3s forwards}
+.err-log div:nth-child(1){animation-delay:.1s}
+.err-log div:nth-child(2){animation-delay:.5s}
+.err-log div:nth-child(3){animation-delay:.9s}
+.err-log div:nth-child(4){animation-delay:1.3s}
+@keyframes logFade{to{opacity:1}}
+.err-actions{display:flex;gap:10px;width:min(100%,340px)}
+.err-actions button{flex:1;padding:14px;border-radius:16px;font-weight:800;font-size:12px;cursor:pointer;border:0}
+.err-btn-retry{background:linear-gradient(135deg,#0ea5e9,#3b82f6);color:#fff;box-shadow:0 5px 0 #1e3a8a}
+.err-btn-retry:active{transform:translateY(4px);box-shadow:0 1px 0 #1e3a8a}
+.err-btn-close{background:rgba(255,255,255,.08);color:#cbd5e1;border:1px solid rgba(255,255,255,.15)}
+.err-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:rgba(239,68,68,.15);border:1px solid rgba(239,68,68,.4);color:#fca5a5;font-size:10px;font-weight:800;letter-spacing:.1em;margin-bottom:18px}
+.err-badge .dot{width:7px;height:7px;border-radius:50%;background:#ef4444;animation:pulseDot 1.2s infinite}
+@keyframes pulseDot{50%{opacity:.3}}
+</style>
+</head>
+<body class="h-[100dvh] w-full relative" id="app-body">
+
+<div id="screen-fingerprint" class="w-full h-full flex flex-col justify-center items-center z-50 fixed inset-0 bg-[#030712]">
+  <div class="mb-12 text-center bubble-enter">
+    <h1 class="ft text-4xl font-black text-white tracking-widest mb-2">VAN CRACKER</h1>
+    <p class="text-cyan-400 text-[10px] tracking-[0.5em] uppercase font-bold">Executor System</p>
+  </div>
+  <div class="fp-container" id="fp-container" onmousedown="startScan()" ontouchstart="startScan()">
+    <div class="fp-glow"></div>
+    <div class="fp-ring" id="fp-ring"></div>
+    <div class="fp-ring ring-two"></div>
+    <i class="fa-solid fa-fingerprint fp-icon" id="fp-icon"></i>
+  </div>
+  <p id="fp-text" class="mt-16 text-slate-400 text-xs font-bold tracking-widest animate-pulse">KETUK SIDIK JARI • PEMINDAIAN ANIMASI</p>
+</div>
+
+<div id="screen-video1" class="screen-video w-full h-full hidden flex-col justify-center items-center fixed inset-0 z-40" onclick="skipVideo1()">
+  <video id="vid1" autoplay muted playsinline webkit-playsinline preload="auto"></video>
+  <button type="button" onclick="event.stopPropagation();skipVideo1()" class="video-skip-text absolute left-1/2 bottom-[17%] -translate-x-1/2 z-50 px-4 py-3 text-white text-[11px] font-black tracking-[.28em] uppercase whitespace-nowrap">CLICK UNTUK MELEWATI <i class="fa-solid fa-angles-right ml-2"></i></button>
+  <div class="absolute ft text-4xl font-black text-white drop-shadow-2xl pointer-events-none" id="fallback-text-1">VAN CRACKER</div>
+</div>
+
+<div id="screen-login" class="login-screen w-full h-full hidden flex-col justify-center items-center px-5 py-7 fixed inset-0 z-30">
+  <div class="login-orb login-orb-blue"></div>
+  <div class="login-orb login-orb-violet"></div>
+  <div class="login-grid"></div>
+  <div class="login-card glass-panel p-7 w-full max-w-md relative z-10 bubble-enter">
+    <div class="login-topline"><span></span> SECURE ACCESS <span></span></div>
+    <div class="text-center mb-8">
+      <div class="w-20 h-20 mx-auto bg-gradient-to-tr from-blue-600 to-cyan-400 rounded-3xl flex items-center justify-center mb-4 shadow-[0_10px_0_#1e40af] -rotate-6">
+        <i class="fa-solid fa-fingerprint text-4xl text-white"></i>
+      </div>
+      <h1 class="ft text-2xl font-black text-white">LOGIN AKSES</h1>
+      <p class="text-slate-400 text-xs mt-2 font-semibold">Masukan kredensial VAN CRACKER</p>
+    </div>
+    <div class="space-y-4">
+      <div class="relative">
+        <i class="fa-solid fa-user absolute left-4 top-4 text-slate-400"></i>
+        <input type="text" id="log-user" placeholder="Username" class="w-full glass-input rounded-2xl py-3.5 pl-12 pr-4 text-sm font-semibold">
+      </div>
+      <div class="relative">
+        <i class="fa-solid fa-lock absolute left-4 top-4 text-slate-400"></i>
+        <input type="password" id="log-pass" placeholder="Password" class="w-full glass-input rounded-2xl py-3.5 pl-12 pr-12 text-sm font-semibold">
+        <i class="fa-solid fa-eye absolute right-4 top-4 text-slate-400 cursor-pointer" onclick="togglePass('log-pass',this)"></i>
+      </div>
+      <label class="remember-login" for="remember-login">
+        <input type="checkbox" id="remember-login" class="remember-check">
+        <span class="remember-box"><i class="fa-solid fa-check"></i></span>
+        <span><strong>Simpan login</strong><small>Isi otomatis di perangkat ini</small></span>
+      </label>
+      <button onclick="doLogin()" id="btn-login" class="w-full btn-3d login-submit text-white font-bold py-4 rounded-2xl mt-4 flex justify-center items-center gap-3 text-sm">
+        <span id="login-text">LOGIN SEKARANG</span>
+        <i class="fa-solid fa-arrow-right-to-bracket" id="login-icon"></i>
+      </button>
+      <p class="login-device-note"><i class="fa-solid fa-shield-halved"></i> Jangan aktifkan di perangkat bersama.</p>
+      <button type="button" onclick="openFreeAccountPage()" class="w-full btn-3d-sec text-white font-black py-3.5 rounded-2xl mt-3 flex items-center justify-center gap-2 text-xs">
+        <i class="fa-solid fa-gift text-cyan-300"></i> GET FREE AKUN
+      </button>
+      <button onclick="openLink('link_buy')" class="w-full btn-3d-sec text-white text-xs font-bold py-3.5 rounded-xl flex justify-center items-center gap-2">
+        <i class="fa-solid fa-cart-shopping text-cyan-400"></i> Beli Akses
+      </button>
+    </div>
+  </div>
+</div>
+
+<div id="screen-video2" class="screen-video w-full h-full hidden flex-col justify-center items-center fixed inset-0 z-50">
+  <video id="vid2" class="w-full h-full object-cover" autoplay playsinline webkit-playsinline preload="auto"></video>
+  <button id="enable-audio-2" onclick="enableScreenAudio(2)" class="hidden absolute bottom-8 left-1/2 -translate-x-1/2 glass-panel text-white px-5 py-3 rounded-full text-xs font-bold z-50">Ketuk untuk aktifkan suara</button>
+  <div class="absolute ft text-4xl font-black text-white drop-shadow-2xl" id="fallback-text-2">VAN CRACKER</div>
+  <button onclick="skipVideo2()" class="absolute top-10 right-6 glass-panel text-white px-6 py-3 rounded-full text-xs font-bold flex items-center gap-2 z-50">Lewati <i class="fa-solid fa-forward-step text-cyan-400"></i></button>
+</div>
+
+<div id="err-overlay">
+  <div class="err-code">502</div>
+  <div class="err-title">GAGAL TERHUBUNG</div>
+  <div class="err-sub">Server tidak dapat dijangkau. Periksa koneksi internet Anda lalu coba lagi.</div>
+  <div class="err-badge"><span class="dot"></span> CONNECTION ERROR</div>
+  <div class="err-log">
+    <div>&gt; Menghubungi server vancracker...</div>
+    <div>&gt; Timeout setelah 1400ms</div>
+    <div>&gt; Koneksi ditolak (ERR_CONNECTION_TIMED_OUT)</div>
+    <div>&gt; Gagal melanjutkan proses login</div>
+  </div>
+  <div class="err-actions">
+    <button class="err-btn-retry" onclick="retryLogin()"><i class="fa-solid fa-rotate-right mr-1"></i> Coba Lagi</button>
+    <button class="err-btn-close" onclick="closeErr()">Tutup</button>
+  </div>
+</div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
+import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+
+const firebaseConfig={apiKey:"AIzaSyA2Nw2NvU21w8AmIXck6Iven28fyjoc9pI",authDomain:"vanzzrat.firebaseapp.com",projectId:"vanzzrat",storageBucket:"vanzzrat.firebasestorage.app",messagingSenderId:"148002959253",appId:"1:148002959253:web:d168776e7ea0ea32e5d09c"};
+
+let app=null,db=null,firebaseReady=false;
+let settings={vid1:"",vid2:""};
+let scanInterval=null;
+let video1Timer=null;
+
+async function initFirebase(){
+  try{
+    if(!firebaseReady){
+      app=initializeApp(firebaseConfig);
+      db=getFirestore(app);
+      firebaseReady=true;
+    }
+    const metaSnap=await getDoc(doc(db,"vancracker","meta"));
+    if(metaSnap.exists()&&metaSnap.data().uiConfig){
+      const c=metaSnap.data().uiConfig;
+      settings.vid1=c.vid1||"";
+      settings.vid2=c.vid2||"";
+    }
+  }catch(e){console.error("Firebase error:",e);}
+}
+
+window.togglePass=function(id,el){
+  const inp=document.getElementById(id);if(!inp)return;
+  if(inp.type==='password'){inp.type='text';el.classList.replace('fa-eye','fa-eye-slash');}
+  else{inp.type='password';el.classList.replace('fa-eye-slash','fa-eye');}
+};
+
+window.startScan=function(){
+  if(scanInterval)return;
+  const ring=document.getElementById('fp-ring');
+  const container=document.getElementById('fp-container');
+  const label=document.getElementById('fp-text');
+  ring.classList.add('active');container.classList.add('active');
+  label.innerText='MEMINDAI SIDIK JARI...';
+  label.classList.remove('animate-pulse');label.classList.add('text-cyan-300');
+  let elapsed=0;
+  scanInterval=setInterval(()=>{
+    elapsed+=100;
+    if(elapsed>=2200){
+      clearInterval(scanInterval);scanInterval=null;
+      const fp=document.getElementById('screen-fingerprint');
+      fp.style.transition='opacity .4s';fp.style.opacity='0';
+      setTimeout(()=>{fp.classList.add('hidden');fp.classList.remove('flex');playVideo1();},400);
+    }
+  },100);
+};
+
+function playVideo1(){
+  const screen=document.getElementById('screen-video1');
+  const video=document.getElementById('vid1');
+  const fallback=document.getElementById('fallback-text-1');
+  screen.classList.remove('hidden');screen.classList.add('flex');
+  clearTimeout(video1Timer);
+  video.pause();video.muted=true;video.defaultMuted=true;video.volume=0;
+  video.setAttribute('playsinline','');video.setAttribute('webkit-playsinline','');
+  video.playsInline=true;
+  if(settings.vid1){
+    video.src=settings.vid1;video.load();
+    video.style.display='block';fallback.style.display='none';
+    video.onended=showLogin;
+    video.onerror=()=>{video.style.display='none';fallback.style.display='block';video1Timer=setTimeout(showLogin,1800);};
+    const p=video.play();if(p&&p.catch)p.catch(()=>{});
+  }else{
+    video.style.display='none';fallback.style.display='block';
+    video1Timer=setTimeout(showLogin,1800);
+  }
+}
+
+window.skipVideo1=function(){clearTimeout(video1Timer);const v=document.getElementById('vid1');if(v)v.pause();showLogin();};
+
+function showLogin(){
+  clearTimeout(video1Timer);
+  const v=document.getElementById('vid1');if(v)v.pause();
+  document.getElementById('screen-video1').classList.add('hidden');
+  document.getElementById('screen-video1').classList.remove('flex');
+  document.getElementById('screen-login').classList.remove('hidden');
+  document.getElementById('screen-login').classList.add('flex');
+}
+
+window.doLogin=function(){
+  const btn=document.getElementById('btn-login');
+  const txt=document.getElementById('login-text');
+  const icon=document.getElementById('login-icon');
+  btn.disabled=true;txt.textContent='MENGHUBUNGKAN...';icon.className='fa-solid fa-spinner spin';
+  setTimeout(()=>{
+    btn.disabled=false;txt.textContent='LOGIN SEKARANG';icon.className='fa-solid fa-arrow-right-to-bracket';
+    document.getElementById('err-overlay').classList.add('show');
+  },1400);
+};
+
+window.closeErr=function(){document.getElementById('err-overlay').classList.remove('show');};
+window.retryLogin=function(){closeErr();doLogin();};
+window.openFreeAccountPage=function(){window.location.href='free.html';};
+window.openLink=function(){alert('Link belum diatur.');};
+
+window.addEventListener('load',async()=>{
+  try{
+    const s=JSON.parse(localStorage.get(34,211,238,.8);animation:skipPulse 2s ease-in-out infinite}
 @keyframes skipPulse{0%,100%{opacity:.72}50%{opacity:1}}
 .dashboard-video-frame{height:clamp(250px,58vw,440px);position:relative;isolation:isolate;border:1px solid rgba(255,255,255,.42);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 22px 48px rgba(0,0,0,.55)}
 .dashboard-video-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
